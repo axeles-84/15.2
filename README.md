@@ -18,13 +18,23 @@
 
 ## 🎬 Демонстрация работы
 
-<video controls autoplay loop muted playsinline width="100%">
-  <source src="https://media.githubusercontent.com/media/axeles-84/15.2/main/5-9gysv1.webm" type="video/webm">
-  <source src="https://github.com/axeles-84/15.2/raw/main/5-9gysv1.webm" type="video/webm">
-  Ваш браузер не поддерживает видео.
-</video>
+<!-- 
+  ВАРИАНТ 1 (GIF из репозитория — работает сразу):
+  Закоммитьте 5.gif в репозиторий и раскомментируйте строку ниже.
+-->
 
-Прямая ссылка: [5-9gysv1.webm](https://github.com/axeles-84/15.2/blob/main/5-9gysv1.webm)
+![Демонстрация работы](https://raw.githubusercontent.com/axeles-84/15.2/main/5.gif)
+
+<!-- 
+  ВАРИАНТ 2 (MP4-вложение GitHub):
+  1. Сконвертируйте видео в MP4 (H.264).
+  2. В веб-редакторе README перетащите 5.mp4 в окно текста.
+  3. Вставьте полученный URL в src тега <video> ниже (без тега <source>).
+-->
+
+<!--
+<video controls autoplay loop muted playsinline width="100%" src="https://github.com/user-attachments/assets/ВАШ_UUID_MP4"></video>
+-->
 
 ## 📂 Файлы конфигурации
 
