@@ -5,7 +5,7 @@
 В рамках домашнего задания развёрнута инфраструктура в Yandex Cloud с помощью Terraform:
 
 - **Object Storage**: бакет с изображением, доступным из интернета.
-- **Instance Group**: группа из трёх ВМ с шаблоном LAMP (`image_id = fd827b91d99psvq5fjit`).
+- **Instance Group**: группа из трёх ВМ с шаблоном LAMP (`image_id = fd827b91d99psvq5fjit`). На стартовой странице ВМ размещена ссылка на изображение из бакета.
 - **Network Load Balancer**: сетевой балансировщик, подключённый к группе ВМ, с проверкой состояния по HTTP.
 
 ## 🏗️ Архитектура
@@ -18,23 +18,9 @@
 
 ## 🎬 Демонстрация работы
 
-<!-- 
-  ВАРИАНТ 1 (GIF из репозитория — работает сразу):
-  Закоммитьте 5.gif в репозиторий и раскомментируйте строку ниже.
--->
+<video src="https://media.githubusercontent.com/media/axeles-84/15.2/main/5-9gysv1.webm" controls autoplay loop muted playsinline width="100%"></video>
 
-![Демонстрация работы](https://raw.githubusercontent.com/axeles-84/15.2/main/5.gif)
-
-<!-- 
-  ВАРИАНТ 2 (MP4-вложение GitHub):
-  1. Сконвертируйте видео в MP4 (H.264).
-  2. В веб-редакторе README перетащите 5.mp4 в окно текста.
-  3. Вставьте полученный URL в src тега <video> ниже (без тега <source>).
--->
-
-<!--
-<video controls autoplay loop muted playsinline width="100%" src="https://github.com/user-attachments/assets/ВАШ_UUID_MP4"></video>
--->
+Если плеер не отображается, видео можно открыть напрямую: [5-9gysv1.webm](https://github.com/axeles-84/15.2/blob/main/5-9gysv1.webm)
 
 ## 📂 Файлы конфигурации
 
